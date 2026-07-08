@@ -8,7 +8,7 @@ import './PortfolioCard.css';
 const profiles = [
   {
     id: 1,
-    name: 'TuteDude',
+    name: 'Kailas Kupate',
     title: 'Product Designer & Frontend Engineer',
     bio: 'I design and build calm, focused product experiences for fast-moving teams. Currently exploring AI-assisted interfaces, design systems, and high-performance UI engineering.',
     photo: 'https://i.pravatar.cc/150?img=12',
@@ -16,7 +16,7 @@ const profiles = [
   },
   {
     id: 2,
-    name: 'Kailas Kupate',
+    name: 'TuteDude',
     title: 'Full Stack Developer',
     bio: 'Passionate about building scalable web applications and clean code. Currently contributing to open-source projects and exploring cloud-native architectures.',
     photo: 'https://i.pravatar.cc/150?img=33',
